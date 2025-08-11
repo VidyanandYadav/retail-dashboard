@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
+import os
 
 # --------- Page Config ---------
 st.set_page_config(page_title="E-Commerce Sales Dashboard",
@@ -26,7 +27,10 @@ st.markdown(
 
 
 # Load Dataset
-df = pd.read_csv(r"C:\Users\deepu\PycharmProjects\PythonProject2\Cleaned_Retail_data")
+# local_path = pd.read_csv(r"C:\Users\deepu\PycharmProjects\PythonProject2\Cleaned_Retail_data")
+
+drive_url = "https://drive.google.com/uc?export=download&id=1qvLU9r_R_dmF7AyWBzobR9yLd22N7Vb4"
+df = pd.read_csv(drive_url)
 
 # Changing the currency type
 def format_currency(num):
